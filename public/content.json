@@ -26,14 +26,16 @@
           "type": "nav",
           "label": "Valores",
           "targetPageId": "valores",
-          "iconName": "Banknote"
+          "iconName": "Banknote",
+          "url": "https://odreguimaraes.github.io/Bio/uploads/OD_VALORES.pdf"
         },
         {
           "id": "4",
           "type": "nav",
           "label": "Horários",
           "targetPageId": "horarios",
-          "iconName": "CalendarDays"
+          "iconName": "CalendarDays",
+          "url": "https://odreguimaraes.github.io/Bio/uploads/OD_HOR_RIOS.pdf"
         }
       ]
     },
@@ -45,14 +47,8 @@
         {
           "id": "v1",
           "type": "file",
-          "label": "Ballet, Jazz e Tecido",
-          "url": "/valores-ballet.png"
-        },
-        {
-          "id": "v2",
-          "type": "file",
-          "label": "Dança Livre, Dança de Salão e Fitness",
-          "url": "/valores-fitness.png"
+          "label": "Valores 2027",
+          "url": "https://odreguimaraes.github.io/Bio/uploads/OD_VALORES.pdf"
         }
       ]
     },
@@ -65,19 +61,19 @@
           "id": "h1",
           "type": "file",
           "label": "Ballet",
-          "url": "/horarios-ballet.png"
+          "url": "https://odreguimaraes.github.io/Bio/uploads/OD_HOR_RIOS__1_.png"
         },
         {
           "id": "h2",
           "type": "file",
           "label": "Jazz",
-          "url": "/horarios-jazz.png"
+          "url": "https://odreguimaraes.github.io/Bio/uploads/OD_HOR_RIOS__2_.png"
         },
         {
-          "id": "h3",
+          "id": "1771522878095",
           "type": "file",
-          "label": "Outras Modalidades",
-          "url": "/horarios-outras.png"
+          "label": "Outras modalidades",
+          "url": "https://odreguimaraes.github.io/Bio/uploads/OD_HOR_RIOS__3_.png"
         }
       ]
     }
